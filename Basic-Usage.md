@@ -1,3 +1,6 @@
+Note: "gi" and "GameInput" objects are synonymous, although we'll use "GameInput" in the documentation.
+***
+
 # Setup
 ## GameInput.debug
 Boolean, set to true for debug messages in the javascript console.
