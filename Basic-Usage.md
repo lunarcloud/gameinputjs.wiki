@@ -13,3 +13,7 @@ Reruns the detection and will trigger the ReshufflePlayers event
 switches the keyboard layout used. Currently only QWERTY and Dvorak are supported.
 ## GameInput.\[onButtonDown / onButtonUp\](function(playerIndex, schemaName))
 Function to run on button events, returns the player and button triggered.
+## GameInput.getPlayer(#).\[onButtonDown / onButtonUp\](button, function)
+More specific event setup where you must know the player index and the button (schemaName) you're triggering on.
+## GameInput.stopUpdateLoop() with GameInput.update()
+You may stop the automatic update loop and manually call update within your game logic's loops.
