@@ -9,7 +9,7 @@ Function to run when gamepads are disconnected/connected
 This is useful for triggering game pauses when the controllers are plugged or unplugged.
 ## GameInput.initialGamePadSetup()
 Reruns the detection and will trigger the ReshufflePlayers event
-## gi.Type.Keyboard.[setQWERTY / setDvorak]()
+## gi.Type.Keyboard.\[setQWERTY / setDvorak\]()
 switches the keyboard layout used. Currently only QWERTY and Dvorak are supported.
-## GameInput.[onButtonDown / onButtonUp](function(playerIndex, schemaName))
+## GameInput.\[onButtonDown / onButtonUp\](function(playerIndex, schemaName))
 Function to run on button events, returns the player and button triggered.
