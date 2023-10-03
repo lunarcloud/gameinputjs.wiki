@@ -1,6 +1,6 @@
 **Work in progress**
 
-We provide `Vector2`, `DetectedBrowser` and `DetectedOS` as exports. We use it internally, and think you might find it useful.
+We provide `Vector2`, `DetectedBrowser` and `DetectedOS` as exports. We use those internally, and think you might find it useful.
 
 Button names are listed here `GamepadMappingKeys`.
 
